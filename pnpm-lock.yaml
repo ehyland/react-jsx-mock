@@ -45,8 +45,8 @@ importers:
         specifier: ^29.7.0
         version: 29.7.0(@types/node@22.3.0)(ts-node@10.9.2(@swc/core@1.7.11)(@types/node@22.3.0)(typescript@5.5.4))
       jest-snapshot-serializer-ansi:
-        specifier: ^2.1.0
-        version: 2.1.0
+        specifier: ^3.0.0
+        version: 3.0.2
       prettier:
         specifier: ^3.3.3
         version: 3.3.3
@@ -1559,6 +1559,10 @@ packages:
     resolution: {integrity: sha512-n5M855fKb2SsfMIiFFoVrABHJC8QtHwVx+mHWP3QcEqBHYienj5dHSgjbxtC0WEZXYt4wcD6zrQElDPhFuZgfA==}
     engines: {node: '>=12'}
 
+  ansi-regex@6.6.0:
+    resolution: {integrity: sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==}
+    engines: {node: '>=12'}
+
   ansi-styles@3.2.1:
     resolution: {integrity: sha512-VT0ZI6kZRdTh8YyJw3SMbYm/u+NqfsAxEpWO0Pf9sq8/e94WxxOpPKx9FR1FlyCtOVDNOQ+8ntlqFxiRc+r5qA==}
     engines: {node: '>=4'}
@@ -2124,6 +2128,10 @@ packages:
     resolution: {integrity: sha512-Fp2IsZDnnyoJkKg22ZyQFvD7QRCcMTsLAtloKXyXWJ1joGLtItRU9Bv/k1o0tELL2NF3ZZBcycSKryZUM+Yl3g==}
     engines: {node: '>=12'}
 
+  has-ansi@6.0.2:
+    resolution: {integrity: sha512-vAyM+6+jAYwSwz0/M0jYKfU9AvAMCz0kH791RsUhvMKGUHXled/3FjcQB3YiQ4Astj5srHdb6B2FHGIfZkOQNg==}
+    engines: {node: '>=18'}
+
   has-flag@3.0.0:
     resolution: {integrity: sha512-sKJf1+ceQBr4SMkvQnBDNDtf4TXpVhVGateu0t918bl30FnbE2m4vNLX+VWe/dpjlb+HugGYzW7uQXH98HPEYw==}
     engines: {node: '>=4'}
@@ -2421,6 +2429,10 @@ packages:
   jest-snapshot-serializer-ansi@2.1.0:
     resolution: {integrity: sha512-g56sP1LFbPSPudPUb/wFFG0tHmTYQfd5EQoMXuaImYRH2DHhMc82ndwZ8lX50G/kt3OLrRW7RRRs0N6UHaR10g==}
     engines: {node: '>=16'}
+
+  jest-snapshot-serializer-ansi@3.0.2:
+    resolution: {integrity: sha512-4oCKNLnR3/jb1nsRdM+Wo7gWV+uvn0feVYnp3rZrxUOsNIkmDnGIFAOwROPHihSl7dZkRfFr2tvG/5gttk+2VQ==}
+    engines: {node: '>=22'}
 
   jest-snapshot@29.7.0:
     resolution: {integrity: sha512-Rm0BMWtxBcioHr1/OX5YCP8Uov4riHvKPknOGs804Zg9JGZgmIBkbtlxJC/7Z4msKYVbIJtfU+tKb8xlYNfdkw==}
@@ -3107,6 +3119,10 @@ packages:
   strip-ansi@7.1.0:
     resolution: {integrity: sha512-iq6eVVI64nQQTRYq2KtEg2d2uU7LElhTJwsH4YzIHZshxlgZms/wIc4VoDQTlG/IvVIrBKG06CrZnp0qv7hkcQ==}
     engines: {node: '>=12'}
+
+  strip-ansi@8.0.0:
+    resolution: {integrity: sha512-HL8cqzg8I2iYft531b/tX01rPHMOyugY6ho03UonjC60n/muvilCNmjAFurGHNuXRHec/ZTWA1Dxh/1hSs6LVQ==}
+    engines: {node: '>=22'}
 
   strip-bom@3.0.0:
     resolution: {integrity: sha512-vavAMRXOgBVNF6nyEEmL3DBK19iRpDcoIwW+swQ+CbGiu7lju6t+JklA1MHweoWtadgt4ISVUsXLyDq34ddcwA==}
@@ -5302,6 +5318,8 @@ snapshots:
 
   ansi-regex@6.0.1: {}
 
+  ansi-regex@6.6.0: {}
+
   ansi-styles@3.2.1:
     dependencies:
       color-convert: 1.9.3
@@ -5901,6 +5919,10 @@ snapshots:
     dependencies:
       ansi-regex: 6.0.1
 
+  has-ansi@6.0.2:
+    dependencies:
+      ansi-regex: 6.0.1
+
   has-flag@3.0.0: {}
 
   has-flag@4.0.0: {}
@@ -6335,6 +6357,11 @@ snapshots:
     dependencies:
       has-ansi: 5.0.1
       strip-ansi: 7.1.0
+
+  jest-snapshot-serializer-ansi@3.0.2:
+    dependencies:
+      has-ansi: 6.0.2
+      strip-ansi: 8.0.0
 
   jest-snapshot@29.7.0:
     dependencies:
@@ -7066,6 +7093,10 @@ snapshots:
   strip-ansi@7.1.0:
     dependencies:
       ansi-regex: 6.0.1
+
+  strip-ansi@8.0.0:
+    dependencies:
+      ansi-regex: 6.6.0
 
   strip-bom@3.0.0: {}
 
